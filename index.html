@@ -249,6 +249,7 @@
         .card.cc      { --c-bg: var(--mint);     --c-line: #8CCDB2; --c-deep: var(--mint-deep); }
         .card.icd     { --c-bg: var(--sky);      --c-line: #8FC2E0; --c-deep: #3B83AE; }
         .card.ecode   { --c-bg: var(--butter);   --c-line: #E5CB63; --c-deep: #A98912; }
+        .card.ccsr23  { --c-bg: var(--mint);     --c-line: #8CCDB2; --c-deep: var(--mint-deep); }
         .card.ccsr    { --c-bg: var(--lavender); --c-line: #B6A2E6; --c-deep: var(--lavender-deep); }
         .card.gongwen { --c-bg: var(--mint);     --c-line: #8CCDB2; --c-deep: var(--mint-deep); }
         .card.future  { --c-bg: #EFE8EE;         --c-line: #C9BBC7; --c-deep: var(--muted); }
@@ -344,7 +345,7 @@
             <div class="tablist" role="tablist" aria-label="系統分類">
                 <button class="tab" role="tab" id="tab-student" data-tab="student" aria-controls="panel-student" aria-selected="true">學生練習區<span class="count">1</span></button>
                 <button class="tab" role="tab" id="tab-drg" data-tab="drg" aria-controls="panel-drg" aria-selected="false" tabindex="-1">Tw DRG<span class="count">4</span></button>
-                <button class="tab" role="tab" id="tab-icd" data-tab="icd" aria-controls="panel-icd" aria-selected="false" tabindex="-1">ICD 10<span class="count">3</span></button>
+                <button class="tab" role="tab" id="tab-icd" data-tab="icd" aria-controls="panel-icd" aria-selected="false" tabindex="-1">ICD 10<span class="count">4</span></button>
                 <button class="tab" role="tab" id="tab-tools" data-tab="tools" aria-controls="panel-tools" aria-selected="false" tabindex="-1">小小工具箱<span class="count">1</span></button>
             </div>
 
@@ -407,8 +408,14 @@
                     </a>
 
                     <a href="ccsr/" target="_blank" class="card ccsr">
-                        <h2>CCSR 分類查詢</h2>
+                        <h2>CCSR 分類查詢 2027 版</h2>
                         <p>輸入 ICD-10-CM 診斷碼或 ICD-10-PCS 處置碼，查詢所屬的 CCSR v2027.1 臨床類別，支援批次查詢。</p>
+                        <span class="card-btn">開始查詢 &rarr;</span>
+                    </a>
+
+                    <a href="ccsr-2023/" target="_blank" class="card ccsr23">
+                        <h2>CCSR 分類查詢 2023 版</h2>
+                        <p>以 CCSR v2023.1 查詢 ICD-10-CM／PCS 代碼的臨床類別，並可比較 2023 版與 2027 版的歸類差異。</p>
                         <span class="card-btn">開始查詢 &rarr;</span>
                     </a>
 

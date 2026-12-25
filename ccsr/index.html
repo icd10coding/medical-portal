@@ -37,7 +37,7 @@ header h1{font-size:clamp(30px,5vw,44px);line-height:1.1;font-weight:700}header 
 nav{display:flex;overflow-x:auto;gap:4px;margin-top:14px}nav a{flex:none;color:#fff;text-decoration:none;padding:12px 16px;border-radius:8px 8px 0 0}nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
 main{padding-block:24px 48px;min-height:55vh}
 </style>
-<header><div class="w"><a class="home" href="../">回醫療資訊系統整合中心</a><h1>CCSR 分類查詢</h1><p>輸入 ICD-10-CM 診斷碼或 ICD-10-PCS 處置碼，查它屬於哪個 CCSR v2027.1 臨床類別。</p>
+<header><div class="w"><a class="home" href="../">回醫療資訊系統整合中心</a><a class="home" style="margin-inline-start:20px" href="../ccsr-2023/">切換到 2023 版</a><h1>CCSR 分類查詢 2027 版</h1><p>輸入 ICD-10-CM 診斷碼或 ICD-10-PCS 處置碼，查它屬於哪個 CCSR v2027.1 臨床類別。</p>
 <form class="q" id="f" role="search"><input id="q" aria-label="代碼或關鍵字" placeholder="代碼、英文說明或中文類別" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="100"><button type="button" id="clr">清除</button></form>
 <div class="ex"><span>試試</span><button class="lk" data-q="I11.0">I11.0</button><button class="lk" data-q="0DTJ4ZZ">0DTJ4ZZ</button><button class="lk" data-q="heart failure">heart failure</button><button class="lk" data-q="糖尿病">糖尿病</button></div>
 <nav aria-label="功能"><a href="#search">查詢</a><a href="#browse">瀏覽類別</a><a href="#batch">批次查詢</a><a href="#rules">歸類規則</a><a href="#changes">版本差異</a></nav></div></header>
